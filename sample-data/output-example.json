@@ -1,0 +1,28 @@
+{
+  "form_id": "CPS-ONB-2026-000001",
+  "status": "ONBOARDED",
+  "onboarded_by": "SYSTEM_AUTO",
+  "delivered_at": "2026-10-24T09:15:42.118302+00:00",
+  "idempotency_key": "ONBOARD_CPS-ONB-2026-000001",
+  "passport_photo_s3_key": "assets/CPS-ONB-2026-000001/passport_photo.jpg",
+  "signature_s3_key": "assets/CPS-ONB-2026-000001/signature.jpg",
+  "first_name": "Adaeze",
+  "middle_name": "",
+  "surname": "Example",
+  "occupation": "Teacher",
+  "date_of_birth": "1985-03-14",
+  "gender": "Female",
+  "tnt_number": "1234567890",
+  "account_type": "Classic",
+  "preferred_means_of_contact": [
+    "SMS",
+    "Email"
+  ],
+  "mobile_number": "+10000000000",
+  "email_address": "applicant@example.com",
+  "address_line_1": "1 Sample Street",
+  "address_line_2": "",
+  "declaration_signed": true,
+  "date_signed": "2026-10-24",
+  "overall_confidence": "0.9312"
+}

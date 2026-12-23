@@ -1,0 +1,13 @@
+{
+  "version": "0",
+  "detail-type": "Object Created",
+  "source": "aws.s3",
+  "detail": {
+    "bucket": {
+      "name": "YOUR_FORMS_BUCKET"
+    },
+    "object": {
+      "key": "forms/2026/10/24/CPS-ONB-2026-000001/page-2.jpg"
+    }
+  }
+}
