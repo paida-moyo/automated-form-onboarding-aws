@@ -6,7 +6,7 @@ A pipeline that reads scanned two-page pension onboarding forms, fills in the ap
 
 ## What we built
 
-We built this as a group, working from a written problem statement for Contoso Pension Services. Their onboarding team retypes more than 1,000 handwritten paper forms a day into the core onboarding application, and the problem statement puts the resulting wait at about 24 hours per customer. Retyping also invites mistakes, especially in long digit fields such as the TNT number.
+We built this as a group, working from a written problem statement for Contoso Pension Services. Their onboarding team retypes hundreds of handwritten paper forms a day into the core onboarding application, and the problem statement puts the resulting wait at about 24 hours per customer. Retyping also invites mistakes, especially in long digit fields such as the TNT number.
 
 Our pipeline starts when a data entry officer uploads the two scanned pages of a form. Amazon Textract reads the pages, Claude on Amazon Bedrock turns the raw text into clean fields and re-reads the date of birth and TNT number from cropped images, and every field gets a confidence score. Forms that score 0.85 or higher are filed automatically. Anything lower pauses and waits for a reviewer to check it next to the original scan. Both paths end in the same place, a record in DynamoDB with an audit entry behind it.
 
