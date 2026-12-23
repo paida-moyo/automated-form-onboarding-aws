@@ -148,8 +148,7 @@ The project shows that handwritten form entry can be split into a part a machine
 
 Built by a team as a group project.
 
-* NAME 1 - [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE-1)
-* NAME 2 - [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE-2)
-* NAME 3 - [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE-3)
-
-Released under the MIT License.
+* Paidamoyo Mandizvidza - [LinkedIn] https://www.linkedin.com/in/paidamoyo-mandizvidza
+* Gideon Obeng - [LinkedIn] https://www.linkedin.com/in/gideon-obeng-7381aa1b3/
+* Mayowa Erinfolami - [LinkedIn] https://www.linkedin.com/in/mayowaerinfolami13b/
+* Tosin - 
